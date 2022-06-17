@@ -17,7 +17,7 @@
 * Name of the app
 * Search field (search for rooms)
    *   Contains an input field named "q"
-   *   Filters out room objects based on either room name , topic name, or description from database
+   *   Filters out room objects based on either room name, topic name, or description from database
 * If user is authenticated, show avatar , user name.
    *   else show default avatar and login option
    *   if user clicked on user name field then it will direct to update-user route.
