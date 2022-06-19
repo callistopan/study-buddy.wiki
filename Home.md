@@ -17,19 +17,19 @@
 * Name of the app
 * Search field (search for rooms)
    *   Contains an input field named "q"
-   *   Filters out room objects based on either room name, topic name, or description from database
-* If user is authenticated, show avatar , user name.
+   *   Filters out room objects based on either room name, topic name, or description from the database
+* If the user is authenticated, show avatar, and user name.
    *   else show default avatar and login option
-   *   if user clicked on user name field then it will direct to update-user route.
+   *   if the user clicked on the user name field then it will direct to the update-user route.
 
-* drop down menu for settings and logout
+* drop-down menu for settings and logout
 
 ***
 
 ### Topics Component
 * We query all the topics from the database and passed only the first five of them to this component
-* Display 5 topics +more link (for viewing and searching for more topics)
-* If user clicks on one of the topics they are redirected to that particular topic containing all rooms (used a query string )
+* Display 5 topics with +more links (for viewing and searching for more topics)
+* If the user clicks on one of the topics they are redirected to that particular topic containing all rooms (used a query string )
 
 
 ***
@@ -37,7 +37,7 @@
 ### Feed Component
 * Display all the study rooms available (sorted in ascending order of update and create date)
 * Each room contains:
-   * Host name
+   * Hostname
    * Created since
    * Room name
    * Number of participants
@@ -49,5 +49,6 @@
  
 
 ### Activity Component
-* 
+* Display recent messages in all rooms. (or a particular topic)
+* User can delete their own messages.
 
